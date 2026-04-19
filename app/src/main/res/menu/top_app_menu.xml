@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/menu_tool_select"
+        android:title="Select Tool"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/menu_brush_type"
+        android:title="Brush Type"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/menu_brush_size"
+        android:title="Brush Size"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/menu_eraser_size"
+        android:title="Eraser Size"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/menu_undo"
+        android:title="Undo"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/menu_redo"
+        android:title="Redo"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/menu_replay"
+        android:title="Replay Drawing"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/menu_add_layer"
+        android:title="Add Layer"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/menu_layer_options"
+        android:title="Layer Manager"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/menu_delete_layer"
+        android:title="Delete Layer"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/menu_grid_toggle"
+        android:title="Grid: OFF"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/menu_snap_toggle"
+        android:title="Snap: ON"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/menu_text_tool"
+        android:title="Text Tool"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/menu_emoji_tool"
+        android:title="Emoji Tool"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/menu_color_picker_tool"
+        android:title="Color Picker Tool"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/menu_hex_color"
+        android:title="HEX Color Input"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/menu_open"
+        android:title="Open"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/menu_save_png"
+        android:title="Save PNG"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/menu_save_jpg"
+        android:title="Save JPG"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/menu_clear"
+        android:title="Clear"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/menu_reset_view"
+        android:title="Reset Zoom/Pan"
+        app:showAsAction="never" />
+</menu>

@@ -1,0 +1,6 @@
+.gradle/
+.gradle-user-home/
+build/
+*.zip
+*.jar
+*.part
